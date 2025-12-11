@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modal with Thank You Message</title>
+    <link rel="stylesheet" href="project2.css">
+</head>
+<body>
+    <!-- Button to open modal -->
+    <button id="openModalBtn">Open Modal</button>
+
+    <!-- Modal structure -->
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <span class="close">&times;</span>
+            <div id="formContainer">
+                <h2>Contact Us</h2>
+                <form id="contactForm">
+                    <label for="name">Name:</label>
+                    <input type="text" id="name" name="name" required>
+
+                    <label for="email">Email:</label>
+                    <input type="email" id="email" name="email" required>
+
+                    <label for="message">Message:</label>
+                    <textarea id="message" name="message" required></textarea>
+
+                    <button type="submit">Send</button>
+                </form>
+            </div>
+            <div id="thankYouMessage" style="display: none;">
+                <h2>Thank You!</h2>
+                           </div>
+        </div>
+    </div>
+
+    <script src="project2.js"></script>
+</body>
+</html>
